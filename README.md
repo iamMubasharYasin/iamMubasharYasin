@@ -1,18 +1,17 @@
 <div align="center">
 
-# Mubashar Yasin
-
-### Full-Stack .NET Developer · Computer Science Student
-
-Building Reliable, Maintainable Web Applications with **C#**, **ASP.NET Core**, and **SQL Server**.
+<img src="./header.svg" alt="Mubashar Yasin, Full-Stack .NET Developer and Computer Science student" width="100%" />
 
 <br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/mubasharyasin)
+[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubasharraj012@gmail.com)
 
 </div>
 
 ---
 
-## About
+## 👨‍💻 About
 
 I'm a Computer Science student and full-stack .NET developer who enjoys turning practical problems into clean, dependable software. I focus on readable code, sensible architecture, and applications that are easy to use and easy to maintain.
 
@@ -23,7 +22,7 @@ I'm a Computer Science student and full-stack .NET developer who enjoys turning 
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Area | Technologies |
 | :--- | :--- |
@@ -40,7 +39,7 @@ I'm a Computer Science student and full-stack .NET developer who enjoys turning 
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### [Web.Tailor](https://github.com/iamMubasharYasin/Web.Tailor)
 
@@ -91,7 +90,7 @@ A real estate management application that simplifies property listing, searching
 
 ---
 
-## Certifications
+## 🎓 Certifications
 
 | Course | Provider | Link |
 | :--- | :---: | :---: |
@@ -101,7 +100,7 @@ A real estate management application that simplifies property listing, searching
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 I'm open to collaborating on .NET web development projects and always glad to talk about software, APIs, and better ways to build useful applications.
 
