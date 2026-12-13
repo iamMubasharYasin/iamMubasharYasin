@@ -1,5 +1,5 @@
 
-<img width="900" height="240" alt="header" src="https://github.com/user-attachments/assets/7df7f1f0-7f98-4128-90bb-78206cd8483b" /><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Mubashar Yasin, Full-Stack .NET Developer" xmlns:c2pa="http://c2pa.org/manifest">
+<img width="900" height="240" alt="header" src="https://github.com/user-attachments/assets/7df7f1f0-7f98-4128-90bb-78206cd8483b" /><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Mubashar Yasin, Full-Stack .NET Developer && Software Engineer" xmlns:c2pa="http://c2pa.org/manifest">
 
 
 
