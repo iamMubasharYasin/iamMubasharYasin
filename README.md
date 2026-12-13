@@ -4,10 +4,6 @@
 
 
 <br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/mubasharyasin)
-[![Email](https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubasharraj012@gmail.com)
-
 </div>
 
 ---
