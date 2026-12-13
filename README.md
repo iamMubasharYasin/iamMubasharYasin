@@ -4,12 +4,9 @@
 
 ### Full-Stack .NET Developer · Computer Science Student
 
-Building reliable, maintainable web applications with **C#**, **ASP.NET Core**, and **SQL Server**.
+Building Reliable, Maintainable Web Applications with **C#**, **ASP.NET Core**, and **SQL Server**.
 
 <br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mubasharyasin)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mubasharraj012@gmail.com)
 
 </div>
 
