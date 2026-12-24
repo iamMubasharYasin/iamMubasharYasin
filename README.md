@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Mubashar Yasin, Full-Stack .NET Developer" />
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/mubasharyasin">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:mubasharraj012@gmail.com">Email</a>
-</p>
 
 ## 👨‍💻 About
 
